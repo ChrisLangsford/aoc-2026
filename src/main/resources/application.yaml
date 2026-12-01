@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: advent-of-code-2026
+  config:
+    # Personal, git-ignored settings such as your session cookie
+    import: optional:file:./application-local.yaml
+  main:
+    banner-mode: off
+  http:
+    clients:
+      connect-timeout: 10s
+      read-timeout: 30s
+      redirects: dont-follow
+  shell:
+    history:
+      # nothing to remember, and this stops an empty .log file being written
+      enabled: false
+    command:
+      history:
+        enabled: false
+
+aoc:
+  year: 2026
+  days: 12
+  input-dir: inputs
+  session: ${AOC_SESSION:}
+  contact: ${AOC_CONTACT:}
+
+logging:
+  level:
+    root: warn

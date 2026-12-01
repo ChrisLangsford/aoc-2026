@@ -1,0 +1,7 @@
+# Copy this file to application-local.yaml (git-ignored) and fill it in.
+aoc:
+  # Log in to adventofcode.com, open browser dev tools,
+  # then Application (or Storage) > Cookies > "session"
+  session: paste-your-session-cookie-value-here
+  # Optional email or repository URL, sent to adventofcode.com in the User-Agent
+  contact: ""
